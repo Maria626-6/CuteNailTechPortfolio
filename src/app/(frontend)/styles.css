@@ -442,6 +442,10 @@ h2 {
   max-width: 960px;
 }
 
+.gallery-card {
+  position: relative;
+}
+
 .gallery-image {
   aspect-ratio: 4 / 5;
   background: var(--light-pink);

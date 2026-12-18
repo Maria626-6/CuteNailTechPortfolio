@@ -18,11 +18,24 @@ type GalleryItem = {
 
 const gallery: GalleryItem[] = [
   {
+    title: 'Linear Chrome',
+    type: 'Acrylic',
+    image: '/images/chrome-lines.jpg',
+    alt: 'Nude nails with delicate gold chrome line art by Maria',
+    badge: 'Recently Done!',
+  },
+  {
+    title: 'French Chrome',
+    type: 'Gel',
+    image: '/images/chrome-frenchie.jpg',
+    alt: 'Long nude nails with turquoise chrome French tips and white floral accents by Maria',
+    badge: 'Recently Done!',
+  },
+  {
     title: 'Love on Fire',
     type: 'Acrylic',
     image: '/images/coral-heart-set.jpg',
     alt: 'Long coral red nails with a soft pink heart accent by Maria',
-    badge: 'Recently Done!',
   },
   {
     title: 'Sunbeam French',
@@ -325,8 +338,8 @@ export default function App() {
               key={item.title}
               tabIndex={item.hoverImage || item.hoverVideo ? 0 : undefined}
             >
+              {item.badge && <span className="gallery-badge">{item.badge}</span>}
               <div className="gallery-image">
-                {item.badge && <span className="gallery-badge">{item.badge}</span>}
                 <Image
                   className={[
                     item.hoverImage || item.hoverVideo ? 'gallery-image-primary' : '',
